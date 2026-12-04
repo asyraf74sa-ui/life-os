@@ -3,6 +3,8 @@
 !.env.example
 node_modules/
 .next/
+*.tsbuildinfo
+next-env.d.ts
 coverage/
 playwright-report/
 test-results/
